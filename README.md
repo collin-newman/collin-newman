@@ -35,5 +35,3 @@ Outside of coding, I enjoy:
 <b>"Add value to the world and the world will add value to you."</b>
 <h2>Connect with me on <a href="https://www.linkedin.com/in/collin-newman-43aa6b112/">LinkedIn!</a></h2>
 
-
-(I still code daily, I just use a VDI and a company GitHub profile now!)
